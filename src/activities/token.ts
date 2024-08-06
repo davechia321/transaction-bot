@@ -11,46 +11,46 @@ const delay = (delayInms) => {
 };
 
 const tokenMetadatas = [
-    // {
-    //     name: "TechCoin",
-    //     symbol: "TCH",
-    //     totalSupply: 1000000000
-    // },
-    // {
-    //     name: "GreenLeaf",
-    //     symbol: "GLF",
-    //     totalSupply: 500000000
-    // },
-    // {
-    //     name: "QuantumBit",
-    //     symbol: "QBT",
-    //     totalSupply: 2000000000
-    // },
-    // {
-    //     name: "BlockChainX",
-    //     symbol: "BCX",
-    //     totalSupply: 750000000
-    // },
     {
-        name: "NixieToken",
-        symbol: "NT",
-        totalSupply: 1500000000
-    },
-    {
-        name: "Hypnos",
-        symbol: "HT",
+        name: "TechCoin",
+        symbol: "TCH",
         totalSupply: 1000000000
     },
     {
-        name: "Morpheus",
-        symbol: "QST",
-        totalSupply: 600000000
+        name: "GreenLeaf",
+        symbol: "GLF",
+        totalSupply: 500000000
     },
     {
-        name: "Zephyr",
-        symbol: "ZP",
-        totalSupply: 800000000
+        name: "QuantumBit",
+        symbol: "QBT",
+        totalSupply: 2000000000
     },
+    {
+        name: "BlockChainX",
+        symbol: "BCX",
+        totalSupply: 750000000
+    },
+    // {
+    //     name: "NixieToken",
+    //     symbol: "NT",
+    //     totalSupply: 1500000000
+    // },
+    // {
+    //     name: "Hypnos",
+    //     symbol: "HT",
+    //     totalSupply: 1000000000
+    // },
+    // {
+    //     name: "Morpheus",
+    //     symbol: "QST",
+    //     totalSupply: 600000000
+    // },
+    // {
+    //     name: "Zephyr",
+    //     symbol: "ZP",
+    //     totalSupply: 800000000
+    // },
     {
         name: "Aetherium",
         symbol: "ATT",
@@ -87,7 +87,7 @@ export const makeTokenTransactions = async (id: number = 0) => {
         } catch (error) {
             console.error("sendTokens error", error.message);
         }
-        const nextTime = randomNumber(60000);
+        const nextTime = randomNumber(20000);
         console.log(colors.yellow(`${tokenMetadatas[id].name} transfer after ${nextTime / 1000}s`));
         setTimeout(sendTokens, nextTime);
     }

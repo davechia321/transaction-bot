@@ -101,7 +101,7 @@ const startSwapBot = async (dexRouter: string, tokenIds: number[]) => {
         } catch (error) {
             console.log("swapTokens error", error.message);
         }
-        const nextTime = randomNumber(60000);
+        const nextTime = randomNumber(20000);
         console.log(colors.cyan(`swap ${swapAmount} ${tokenMetadatas[tokenIds[0]].name} and ${tokenMetadatas[tokenIds[1]].name}, next after ${nextTime / 1000}s`));
         setTimeout(swapTokens, nextTime);
     }
